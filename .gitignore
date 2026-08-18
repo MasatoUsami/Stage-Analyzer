@@ -23,3 +23,6 @@ output/
 .idea/
 
 .vscode/
+
+# Generated documentation
+README.html
